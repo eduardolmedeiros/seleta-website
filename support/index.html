@@ -27,8 +27,8 @@
 <link rel="apple-touch-icon" href="/img/touch-icon.png">
 <script>try{document.documentElement.dataset.theme=localStorage.getItem("seleta-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
 <link rel="stylesheet" href="contact.css?v=1">
-<link rel="stylesheet" href="/style.css?v=1">
-<script src="/locales.js?v=1" defer></script>
+<link rel="stylesheet" href="/style.css?v=2">
+<script src="/locales.js?v=2" defer></script>
 <script src="/app.js?v=1" defer></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="contact.js?v=1" defer></script>
@@ -90,7 +90,7 @@
     <label><span data-i18n="formEmail">Email</span><input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required></label>
   </div>
   <div class="contact-row">
-    <label><span data-i18n="formCategory">Category</span><select id="contact-category" name="category"><option value="general" data-i18n="formGeneral">General inquiry</option><option value="bug" data-i18n="formBug">Bug report</option><option value="feature" data-i18n="formFeature">Feature request</option><option value="billing" data-i18n="formBilling">Subscription &amp; billing</option><option value="privacy" data-i18n="formPrivacy">Privacy request</option></select></label>
+    <label><span data-i18n="formCategory">Category</span><select id="contact-category" name="category"><option value="general" data-i18n="formGeneral">General inquiry</option><option value="bug" data-i18n="formBug">Bug report</option><option value="feature" data-i18n="formFeature">Feature request</option><option value="privacy" data-i18n="formPrivacy">Privacy request</option></select></label>
     <label><span data-i18n="formPlatform">Platform</span><select id="contact-platform" name="platform"><option value="iOS" selected>iOS</option><option value="iPadOS">iPadOS</option><option value="macOS">macOS</option><option value="other" data-i18n="formOther">Other</option></select></label>
   </div>
   <label><span data-i18n="formMessage">Message</span><textarea id="contact-message" name="message" rows="6" maxlength="4000" required aria-describedby="contact-hint"></textarea></label>
